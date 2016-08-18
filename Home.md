@@ -1,0 +1,3 @@
+Welcome to the CodeBreaker wiki!
+ヒット＆ブローを簡単ですが作ってみました。
+srcはフリーでの公開なので独自のヒット＆ブローに改良してくださいね
